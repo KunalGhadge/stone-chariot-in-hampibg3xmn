@@ -1,1 +1,0 @@
-# stone-chariot-in-hampibg3xmn
